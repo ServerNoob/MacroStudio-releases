@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0
+
+MacroStudio can now update itself.
+
+- MacroStudio checks for new versions once a day and offers to install them. Click **Update now** and it restarts on the new version, with your macros and settings kept
+- Check for updates any time from Help or Settings, or turn automatic checks off in Settings
+- **Install from file** in Settings installs a MacroStudio zip you downloaded
+- Help → What's new shows what changed in your version
+- If an update can't finish, MacroStudio puts the old version back and tells you
+
 ## 0.3.0
 
 MacroStudio can now control windows, share macros, handle errors, react to events, work through spreadsheets and run in the background.
