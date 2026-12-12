@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.3
+
+- Check Pixel, Wait For Pixel and Read Pixel have a "Relative to" setting like the other screen steps: pick a pixel relative to a window (or a monitor) and it stays on the same spot of that window when it moves. Wait For Pixel follows the window even while it's waiting. A position wired in from another step, like Find Image's, is still a screen position
+- Drop a .macro or .msm file anywhere on the MacroStudio window to open it (you're asked about unsaved changes first)
+- The arrows and dots on node edges are drawn above the node's border, so the border no longer cuts through them
+
 ## 1.2.2
 
 - New Organize button above the canvas (also View → Organize nodes, Ctrl+L): lays the nodes out neatly. Each flow reads left to right in the order its steps run, with straight wires; branches like Found / Not found stack top to bottom; value nodes sit next to the step that uses them; separate flows stack under each other and unconnected nodes line up at the bottom. Groups follow their nodes, and one Undo puts everything back
