@@ -1,0 +1,33 @@
+MacroStudio License
+
+Copyright (c) 2026 ServerNoob. All rights reserved.
+
+MacroStudio is free. You may download it from the official releases page
+(https://github.com/ServerNoob/MacroStudio-releases/releases), install it on any number
+of computers you use, and use it for any purpose, including commercial work. Macros
+you make with MacroStudio are yours, and you may share them however you like.
+
+You may not:
+- sell MacroStudio, or charge for access to it;
+- share modified copies of MacroStudio, or publish MacroStudio under another name;
+- reverse engineer, decompile or disassemble MacroStudio, except where the law allows it
+  regardless of this limit;
+- host MacroStudio for download somewhere else. Share a link to the releases page
+  instead, so people get the official version.
+
+MacroStudio comes with open-source components (among them Python, Qt for Python,
+OpenCV and pynput), which are covered by their own licenses, not by this one. See
+THIRD-PARTY-NOTICES.txt and the licenses folder. Nothing in this license limits what
+those licenses allow. In particular, you may replace or modify the components licensed
+under the GNU LGPL, and reverse engineer MacroStudio as far as needed to debug such
+changes.
+
+You are responsible for how you use the macros you run. Some games, websites and
+services do not allow automated input; check their rules first.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
