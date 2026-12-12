@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.2.1
+
+- New fast screen capture: MacroStudio now reads the screen straight from the graphics card (Windows Desktop Duplication) instead of asking Windows for a screenshot each time. A small area takes about 0.2 ms instead of 6 ms, and both monitors about 8 ms instead of 40 ms, so every image, color, bar and text step reacts sooner. If it isn't available it quietly uses the old way, and Settings → Fast screen capture turns it off if a game ever shows up black or frozen
+- Hold Until In Zone reads the bar much faster: about 140 times a second for a roomy area instead of about 38, so fast bars no longer shoot past the zone before it lets go. Press When In Zone, Read Bar Level, Find Color Blob and the "show what nodes see" view get faster too
+- Searching the whole screen is 2 to 5 times faster: image steps (Find, Wait For, Click Image, Count Images, Click All) take about 55 ms instead of 110-200 ms, Find Color about 45 ms instead of 210 ms, and every screenshot is quicker. Pictures with fine detail, like small text, are still searched at full size so they're never missed
+- "Color" is now spelled the same way everywhere (node names like Find Color and Find Color Blob, settings and help). Macros saved with the old wording open as before
+
 ## 1.2.0
 
-- **Show what nodes see:** the new eye button draws what nodes see on top of the screen. Red shows where a node looks, green shows what it finds: matched pictures with their accuracy, matching colour pixels, text it reads, a fill bar's fill and zone, and pixel colours. Turn it on for the selected node (it keeps showing while you're in another app) or for whatever a running macro is doing
+- **Show what nodes see:** the new eye button draws what nodes see on top of the screen. Red shows where a node looks, green shows what it finds: matched pictures with their accuracy, matching color pixels, text it reads, a fill bar's fill and zone, and pixel colors. Turn it on for the selected node (it keeps showing while you're in another app) or for whatever a running macro is doing
 
 ## 1.1.3
 
@@ -27,7 +34,7 @@
   - **Click Moving Target**: clicks where a moving picture is going to be
   - **Wait For Any Image**: waits for whichever of up to four pictures appears first
   - **Wait Until Still**: waits for an area to stop changing
-  - **Find Colour Blob**: finds the biggest patch of a colour
+  - **Find Color Blob**: finds the biggest patch of a color
   - **Click All**: clicks every copy of a picture
   - **On Stuck**: runs when the screen or a variable stops changing for a while
   - **Cooldown**: lets the flow through at most once every so many seconds
