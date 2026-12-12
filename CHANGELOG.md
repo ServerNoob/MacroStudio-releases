@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- When a macro finishes, MacroStudio comes back where it was instead of jumping on top of everything. Windows that were in front of it stay in front
+
 ## 1.0.0
 
 MacroStudio can now update itself.
