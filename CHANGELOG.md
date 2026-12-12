@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.4
+
+- Wait For Text gives up on time. A read of a big area could take a second or more, and the step waited for it to finish, so it ran past "Give up after". Now the time limit cuts a read short, and Stop works in the middle of one too
+- Reading the whole screen with Enlarge text set to 2× to 4× is much faster: it no longer enlarges past the size Windows can read only to shrink it back
+- A text read that Windows never finishes is abandoned after 8 s and the reader is restarted, instead of hanging the macro
+- When a wait step gives up and nothing is connected to its Timed out output, the log now says so. In a loop this used to look like the step never gave up, because the loop just started it again. Connect Timed out to Break Loop to leave the loop
+- Wait steps no longer sleep past their give-up time between checks
+
 ## 1.2.3
 
 - Check Pixel, Wait For Pixel and Read Pixel have a "Relative to" setting like the other screen steps: pick a pixel relative to a window (or a monitor) and it stays on the same spot of that window when it moves. Wait For Pixel follows the window even while it's waiting. A position wired in from another step, like Find Image's, is still a screen position
