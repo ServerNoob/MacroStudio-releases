@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Typing in a window box (Focus Window, Wait For Window and the other window steps) now shows a list of matching open windows under the box. The part that matches is highlighted, the closest match is first, and Enter fills it in. Windows opened while you type show up too
+- Dropdowns stay the width of the settings panel. Before, a window with a very long title (like a browser tab) stretched every dropdown on the page
+
 ## 1.1.1
 
 - Dropdowns open as a normal list under the box again, at most 10 rows with a scrollbar, instead of covering the box and growing to fill the screen
