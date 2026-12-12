@@ -25,9 +25,13 @@ Windows may show a SmartScreen warning the first time, because the app isn't sig
 
 ## Updating
 
-See what's new in each version in [CHANGELOG.md](CHANGELOG.md), or on the [releases page](https://github.com/ServerNoob/MacroStudio-releases/releases).
+MacroStudio 1.0.0 and later update themselves. Once a day MacroStudio checks for a new version and shows what's new. Click **Update now** and it downloads the update, installs it and restarts, with your macros and settings kept. You can check any time from **Help → Check for updates**, or turn the daily check off in **Settings → Updates**.
 
-To update, download the new zip and replace your `MacroStudio` folder with the new one. Your macros are your own files and your settings are kept, so nothing is lost.
+Coming from 0.3.0 or earlier? Download the latest zip once and replace your `MacroStudio` folder with it. After that, updates install themselves.
+
+To install a zip you downloaded yourself, use **Settings → Updates → Install from file**.
+
+See what's new in each version in [CHANGELOG.md](CHANGELOG.md), or on the [releases page](https://github.com/ServerNoob/MacroStudio-releases/releases).
 
 ## License
 
