@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.1.0
+
+- New **Hold Until In Zone** node for fill-bar minigames: it holds the mouse while a bar fills and lets go when the fill reaches the zone. The bar can start anywhere, and the zone can move, change size and be a gradient. Set where in the zone to aim and how much lag to allow for
+- New nodes for games and harder jobs:
+  - **Press When In Zone**: press once while a moving marker is inside the zone
+  - **Read Bar Level**: how full a health or progress bar is, 0 to 100%
+  - **Press Shown Key**: presses whichever key a quick-time prompt shows, prompt after prompt. Reads lone letters like "E" or "[Q]" that text recognition used to miss, as well as "Press E" style prompts, or matches pictures you capture
+  - **Click Moving Target**: clicks where a moving picture is going to be
+  - **Wait For Any Image**: waits for whichever of up to four pictures appears first
+  - **Wait Until Still**: waits for an area to stop changing
+  - **Find Colour Blob**: finds the biggest patch of a colour
+  - **Click All**: clicks every copy of a picture
+  - **On Stuck**: runs when the screen or a variable stops changing for a while
+  - **Cooldown**: lets the flow through at most once every so many seconds
+  - **Send Webhook**: sends a message and screenshot to Discord or to your own website
+  - **Ask Me**: asks you a question while the macro runs and saves the answer
+- Scrolling over a settings page no longer changes dropdowns and number boxes you scroll past. The page scrolls instead
+- Webhook addresses are left out when you share a macro
+- The mouse position in the bottom-right corner is now white and also shows where the mouse is inside the window you last used, ready to type into a node set to "Relative to: Window"
+
 ## 1.0.1
 
 - When a macro finishes, MacroStudio comes back where it was instead of jumping on top of everything. Windows that were in front of it stay in front
