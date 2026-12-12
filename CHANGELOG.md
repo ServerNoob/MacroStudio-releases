@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Dropdowns open as a normal list under the box again, at most 10 rows with a scrollbar, instead of covering the box and growing to fill the screen
+
 ## 1.1.0
 
 - New **Hold Until In Zone** node for fill-bar minigames: it holds the mouse while a bar fills and lets go when the fill reaches the zone. The bar can start anywhere, and the zone can move, change size and be a gradient. Set where in the zone to aim and how much lag to allow for
