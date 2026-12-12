@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- **Show what nodes see:** the new eye button draws what nodes see on top of the screen. Red shows where a node looks, green shows what it finds: matched pictures with their accuracy, matching colour pixels, text it reads, a fill bar's fill and zone, and pixel colours. Turn it on for the selected node (it keeps showing while you're in another app) or for whatever a running macro is doing
+
 ## 1.1.3
 
 - Hold Until In Zone has a new **Start looking** setting for games where the bar only appears after you've been holding for a few seconds. *When the bar appears* keeps holding and waits for the bar instead of mistaking the scenery for it; *After a delay* waits a set time
