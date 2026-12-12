@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- Hold Until In Zone has a new **Start looking** setting for games where the bar only appears after you've been holding for a few seconds. *When the bar appears* keeps holding and waits for the bar instead of mistaking the scenery for it; *After a delay* waits a set time
+
 ## 1.1.2
 
 - Typing in a window box (Focus Window, Wait For Window and the other window steps) now shows a list of matching open windows under the box. The part that matches is highlighted, the closest match is first, and Enter fills it in. Windows opened while you type show up too
