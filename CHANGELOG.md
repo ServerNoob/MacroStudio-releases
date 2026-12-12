@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.2
+
+- New Organize button above the canvas (also View → Organize nodes, Ctrl+L): lays the nodes out neatly. Each flow reads left to right in the order its steps run, with straight wires; branches like Found / Not found stack top to bottom; value nodes sit next to the step that uses them; separate flows stack under each other and unconnected nodes line up at the bottom. Groups follow their nodes, and one Undo puts everything back
+- Fixed "Another RecognizeAsync operation is already running" in Wait For Text and the other text steps. It happened when two text reads ran at the same moment (two flows, a background macro, or the "show what nodes see" view); now they take turns
+- Clicks and mouse moves register in more apps and games:
+  - moving the cursor (Click, Move Mouse, Drag and every step that moves first) sends real mouse movements, so games that read the mouse directly see it. Before, these games never saw the cursor move at all
+  - there's a short beat after the cursor arrives before pressing, so buttons notice the hover first
+  - a click with Hold 0 ms now lasts 30 ms instead of 0, which games that check the mouse once a frame used to miss
+- Key taps last at least 30 ms (a Hold of 0, and a few built-in presses, used to be 0-20 ms), so games that check the keyboard once a frame don't miss them
+- If a click or key goes to a program running as administrator, the log now says so. Windows silently ignores clicks and keys sent there unless MacroStudio also runs as administrator
+
 ## 1.2.1
 
 - New fast screen capture: MacroStudio now reads the screen straight from the graphics card (Windows Desktop Duplication) instead of asking Windows for a screenshot each time. A small area takes about 0.2 ms instead of 6 ms, and both monitors about 8 ms instead of 40 ms, so every image, color, bar and text step reacts sooner. If it isn't available it quietly uses the old way, and Settings → Fast screen capture turns it off if a game ever shows up black or frozen
