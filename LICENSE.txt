@@ -15,12 +15,10 @@ You may not:
 - host MacroStudio for download somewhere else. Share a link to the releases page
   instead, so people get the official version.
 
-MacroStudio comes with open-source components (among them Python, Qt for Python,
-OpenCV and pynput), which are covered by their own licenses, not by this one. See
+MacroStudio comes with open-source components (among them egui and other Rust
+libraries), which are covered by their own licenses, not by this one. See
 THIRD-PARTY-NOTICES.txt and the licenses folder. Nothing in this license limits what
-those licenses allow. In particular, you may replace or modify the components licensed
-under the GNU LGPL, and reverse engineer MacroStudio as far as needed to debug such
-changes.
+those licenses allow.
 
 You are responsible for how you use the macros you run. Some games, websites and
 services do not allow automated input; check their rules first.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0
+- MacroStudio is now written in Rust. It starts faster, uses less memory and no longer needs a bundled Python.
+- MacroStudio now runs on Macs, both Apple silicon and Intel. macOS asks for permission to control the mouse and keyboard and to see the screen; Help → Permissions shows what's allowed.
+- New look: floating panels, redesigned nodes and wires, and seven color palettes to choose from in Settings. Each one recolors the whole window, nodes and groups included.
+- Your macros, .msm files, share codes, settings and background macros carry over from earlier versions.
+
 ## 1.2.4
 
 - Wait For Text gives up on time. A read of a big area could take a second or more, and the step waited for it to finish, so it ran past "Give up after". Now the time limit cuts a read short, and Stop works in the middle of one too
