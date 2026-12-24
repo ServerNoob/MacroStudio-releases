@@ -1,13 +1,55 @@
+<div align="center">
+
+<img src="images/icon.png" width="112" alt="MacroStudio icon">
+
 # MacroStudio
 
-A visual macro builder for Windows and Mac. Connect steps on a canvas to automate your mouse and keyboard, and react to what's on screen.
+**A visual macro builder for Windows and Mac.**<br>
+Connect steps on a canvas to automate your mouse and keyboard, and react to what's on screen.
 
-- Find an image or text on screen and click it, or wait for it to appear
-- Record what you do and turn it into steps you can edit
-- Move, resize and focus windows, with clicks that follow a window when it moves
-- Loop over the rows of a spreadsheet, retry steps that fail, and save results to a file
-- Run macros on a schedule or when a window opens, or keep them running in the tray or menu bar with their own hotkeys
-- Share a macro as a small file or a code you can paste into a chat
+[![Latest release](https://img.shields.io/github/v/release/ServerNoob/MacroStudio-releases?label=release&color=4F8DFF)](https://github.com/ServerNoob/MacroStudio-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ServerNoob/MacroStudio-releases/total?color=5CD672)](https://github.com/ServerNoob/MacroStudio-releases/releases)
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-46B8FF)
+![macOS 13 or later](https://img.shields.io/badge/macOS-13%2B-C77BFF)
+
+[**Download**](#download) · [What's new](CHANGELOG.md) · [Report a problem](https://github.com/ServerNoob/MacroStudio-releases/issues)
+
+<img src="images/hero.png" alt="MacroStudio with two flows on the canvas: one presses a key in a loop while the other watches for a popup and closes it">
+
+</div>
+
+## What it does
+
+- **Sees the screen.** Find an image or text and click it, or wait for it to appear
+- **Records.** Do something once and turn it into steps you can edit
+- **Follows windows.** Move, resize and focus them, with clicks that stay on target when a window moves
+- **Works with data.** Loop over the rows of a spreadsheet, retry steps that fail, and save results to a file
+- **Runs on its own.** Start macros on a schedule or when a window opens, or keep them in the tray or menu bar with their own hotkeys
+- **Shares easily.** Send a macro as a small file or a code you can paste into a chat
+
+### Watch it run
+
+Steps light up as they run, and the log tells you what happened. Pause at any step to look at the values inside.
+
+<div align="center">
+<img src="images/run.png" width="820" alt="A macro that just finished, with its last steps glowing and the log below">
+</div>
+
+### Record, then edit
+
+A recording becomes ordinary steps, so you can fix one click without doing it all again.
+
+<div align="center">
+<img src="images/record.png" width="480" alt="Choosing how to add a recording: as editable steps or as one step">
+</div>
+
+### Make it yours
+
+Seven color palettes recolor the whole window, nodes and groups included.
+
+<div align="center">
+<img src="images/palettes.png" alt="Six of the palettes: Iris, Mint, Ember, Rose, Citrus and Noob">
+</div>
 
 ## Download
 
