@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.0
+- Active macros (Run → Active macros, Ctrl+B) replaces the background macros list. Your macros and hotkeys carry over.
+  - Every macro has its own on/off switch.
+  - Put macros in categories, like Gaming or Productivity, each with a switch of its own. Turning a category off stops everything in it and remembers each macro's switch for when you turn it back on. One more switch turns all of them off.
+  - "Keep running while it's on" starts a macro as soon as it's switched on, and its hotkey then switches it on and off.
+  - The same hotkey can be used in two categories, as long as only one of them is on.
+  - The tray menu shows the categories too.
+- Hotkeys can be exact, so a hotkey on C ignores Ctrl+C. It's an option for each active macro, and "Exact keys only" on On Hotkey. Hotkeys work as before unless you turn it on.
+- On Windows, MacroStudio now runs as one copy. Opening a macro file while it's running opens it in the window you already have, and starting it again brings that window forward. Before, a second copy also answered every hotkey, so macros could start twice, and the two could overwrite each other's settings.
+- When several macros run at once, one ending no longer lets go of keys and mouse buttons another is still holding.
+- On a Mac, macros that only click and type no longer ask for the Screen Recording permission.
+- Esc in a menu inside a window closes just the menu.
+
 ## 2.0.0
 - MacroStudio is now written in Rust. It starts faster, uses less memory and no longer needs a bundled Python.
 - MacroStudio now runs on Macs, both Apple silicon and Intel. macOS asks for permission to control the mouse and keyboard and to see the screen; Help → Permissions shows what's allowed.
