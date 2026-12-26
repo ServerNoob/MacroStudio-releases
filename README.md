@@ -43,6 +43,14 @@ A recording becomes ordinary steps, so you can fix one click without doing it al
 <img src="images/record.png" width="480" alt="Choosing how to add a recording: as editable steps or as one step">
 </div>
 
+### Keep macros ready
+
+Put your macros in categories and switch a whole category on or off. Each macro remembers its own switch, and its hotkey works even with the window closed.
+
+<div align="center">
+<img src="images/active.png" width="720" alt="The active macros list: Gaming is on with one macro running, and Productivity is switched off">
+</div>
+
 ### Make it yours
 
 Seven color palettes recolor the whole window, nodes and groups included.
