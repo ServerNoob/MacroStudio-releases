@@ -14,7 +14,7 @@ Connect steps on a canvas to automate your mouse and keyboard, and react to what
 
 [**Download**](#download) · [What's new](CHANGELOG.md) · [Report a problem](https://github.com/ServerNoob/MacroStudio-releases/issues)
 
-<img src="images/hero.png" alt="MacroStudio with two flows on the canvas: one presses a key in a loop while the other watches for a popup and closes it">
+<img src="images/hero.png" alt="MacroStudio with three macros open in tabs. The one in front has two flows: one presses a key in a loop while the other watches for a popup and closes it">
 
 </div>
 
@@ -25,7 +25,9 @@ Connect steps on a canvas to automate your mouse and keyboard, and react to what
 - **Follows windows.** Move, resize and focus them, with clicks that stay on target when a window moves
 - **Works with data.** Loop over the rows of a spreadsheet, retry steps that fail, and save results to a file
 - **Runs on its own.** Start macros on a schedule or when a window opens, or keep them in the tray or menu bar with their own hotkeys
-- **Shares easily.** Send a macro as a small file or a code you can paste into a chat
+- **Uses any key.** Hotkeys on the keyboard, the mouse wheel or a game controller, one key working as another, and text that types itself out
+- **Opens AutoHotkey scripts.** Version 1 and 2 scripts become macros you can see and change, with a report of anything that needs another look
+- **Shares easily.** Send a macro as a small file or a code you can paste into a chat, or a whole set of macros as one pack
 
 ### Watch it run
 
@@ -41,6 +43,14 @@ A recording becomes ordinary steps, so you can fix one click without doing it al
 
 <div align="center">
 <img src="images/record.png" width="480" alt="Choosing how to add a recording: as editable steps or as one step">
+</div>
+
+### Give a macro its own window
+
+Drag together text, fields, tables and buttons, and choose what each button does. Good for picking settings before a macro starts, or for showing how far it is.
+
+<div align="center">
+<img src="images/window.png" width="820" alt="The designer with a window for a fishing macro: a rod to pick, a number of rounds, a table of catches, a progress bar and Start and Stop buttons">
 </div>
 
 ### Keep macros ready
