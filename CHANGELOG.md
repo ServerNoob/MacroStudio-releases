@@ -1,5 +1,62 @@
 # Changelog
 
+## 2.2.0
+- Tabs: several macros can be open in one window. Opening a file, an example or a share code adds a tab instead of replacing what you had open.
+  - Ctrl+T starts a new macro, Ctrl+W closes a tab, Ctrl+Tab goes to the next one and Shift+Ctrl+T opens the last one you closed. Drag tabs to reorder them.
+  - Opening a file that's already open goes to its tab, and you can pick or drop several files at once.
+  - Editing one macro while another runs is fine: a run stays with its own tab, which comes back if a step fails or pauses.
+  - You're only asked about unsaved changes when closing a tab or quitting, and then about every macro that has some.
+- Macros can run other macros:
+  - The new **Run Macro** step runs a saved macro, waits for it or lets both run at once, gives it values and gets a result back.
+  - **Stop Other Macro** stops one that's running, wherever it was started.
+  - Stopping or pausing a macro does the same to the ones it started. Two macros that would start each other forever stop with a message instead.
+- Macro packs make a set of macros easy to hand out:
+  - Drop a folder or a zip of macros onto MacroStudio to add them as a category. You see what's in it first, and the category starts switched off, so nothing runs until you turn it on.
+  - **Save as a pack** in a category's options makes a zip with its macros, hotkeys, options and apps, plus any macros they run. Webhook addresses are left out.
+  - A newer version of a pack can replace the one you have and keep your hotkeys.
+- Macros can have settings: add a **Setting** step for things like a speed or a key, and people can change it in Active macros without opening the macro.
+- Hotkeys can do more, both in Active macros and on the On Hotkey step:
+  - **Other apps don't get it** keeps the key from the app you're in. Combinations like Ctrl+C keep working when the hotkey is just C.
+  - **Pressed again while it's running** can stop that flow, so one key turns something on and off.
+- **On Text** is a new trigger for text you type in any app. It can replace what you typed, like btw with "by the way", or run steps.
+- Press Key has a Key input, so the key can come from a setting or a variable.
+- Sharing a macro or a pack warns you if steps in it mention your user folder.
+- AutoHotkey scripts, version 1 and 2, can be opened or dropped in to convert them to macros. Most of what macro scripts use is converted: hotkeys, remaps, text replacements, keys and clicks, loops, functions, timers, lists, files, windows, colors, pictures and more. A report lists what wasn't, and each of those lines stays in the macro as a switched-off step. Nothing in a script is run while it's converted.
+- Steps that aren't ready say **needs setup**, like a webhook without its address. Webhook addresses are left out of shared macros, so opening one now tells you to fill yours in.
+- Macros can show **windows of their own**, with text, fields, lists, tables, trees, sliders, tabs and buttons. Drag them together in a designer. **On My Window** runs steps when a button is pressed, and **Change My Window** updates what's shown.
+- **Functions take values and give one back**, and can keep variables to themselves, so a function can even run itself.
+- **Classes and objects**, for keeping what belongs together in one place: every enemy with its own health, and Functions for what it can do. A class can be inside another.
+- **Game controllers**: choose a button anywhere you choose a key. **Read Controller** gives the sticks and triggers.
+- **Make Hotkey** makes hotkeys while a macro runs, or turns one off and on, like a key someone picks in your window.
+- **Go To** and **Label** jump to another place in a macro, out of any loop.
+- **Call DLL Function** and **DLL Memory** reach what Windows offers beyond the other steps. They run in a separate process, so a mistake can't crash MacroStudio. With **DLL Callback**, Windows can call one of your Functions. Windows only.
+- **Windows Object** uses other programs and parts of Windows that can be controlled this way (COM), like Excel, the speech voice or the Windows shell. Windows only.
+- New steps:
+  - **Remap Key** makes one key work as another, including holding it.
+  - **Send To Window** types or presses keys in a window that isn't in front, and on Windows clicks in it too.
+  - **Edit Text** replaces, cuts, searches and measures text, with patterns too.
+  - **Show Text** puts a note over the screen, and **Ask Several Things** shows a small form.
+  - **Date and Time**, **Manage File**, **Read Saved Value** and **Write Saved Value** (to remember things for next time), **Set Named Value**, **Program Running**, **End Program**, and **Turn Triggers On / Off**.
+- Better steps:
+  - Hotkeys can use the mouse wheel and mouse buttons, and can run when the key is let go.
+  - Count Images and Click All Matches can look inside a window. They offered it before, but it didn't work.
+  - Call Function can start later, or run alongside the rest.
+  - Click can hold keys like Ctrl. Wait For Key can wait for a key to be let go. Is Key Held can check Caps Lock.
+  - If and Compare can match patterns and ignore capitals. Math can round, and more.
+  - Find Image also gives the picture's top-left corner, Read Pixel gives the color as a number, and Ask Me can show just a message.
+  - Windows can be named with {variables}, and Window Info gives a window's number. Math can work with bits, and Change List takes its position from a wire.
+  - For Each goes over named values, and Random Number and Scroll take their numbers from wires.
+- Wires go around nodes instead of under them, most of all when they lead back to an earlier step.
+- Start macros from outside MacroStudio, for example from a shortcut, Stream Deck or Task Scheduler: `MacroStudio.exe --run "C:\path\to\my.macro"`. If MacroStudio isn't open, it runs the macro without a window and closes again. On Windows, `--toggle` starts it or stops it, and `--stop` stops it.
+- The macros you had open come back next time. Settings → Editor → Open the same macros next time turns that off.
+- If MacroStudio closes unexpectedly, your unsaved changes are recovered when you start it again.
+- Categories in Active macros can be for certain apps: choose **Only while an app is in front** in a category's options and pick a program, or part of a window's title. Its macros and hotkeys only work while that app is in front, so Gaming can turn itself on with your game.
+  - Switching to another app stops its macros. "Let macros finish when I switch away" in the same menu lets running ones carry on.
+  - Macros set to "Keep running while it's on" start again when you come back.
+  - Two categories for different apps can use the same hotkey.
+- A macro with an On Error step ends when it's done, instead of waiting until it's stopped.
+- On a Mac: file paths written with \ work, MacroStudio only asks for permission to control the Mac when a macro needs it, and AutoHotkey scripts can be opened from Finder. After Accessibility is turned on, MacroStudio offers to restart, since some hotkeys only work then.
+
 ## 2.1.0
 - Active macros (Run → Active macros, Ctrl+B) replaces the background macros list. Your macros and hotkeys carry over.
   - Every macro has its own on/off switch.
